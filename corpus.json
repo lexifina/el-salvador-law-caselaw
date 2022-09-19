@@ -1,0 +1,10 @@
+{
+  "path": "el-salvador/national/caselaw",
+  "name": "El Salvador: case law",
+  "language": "es",
+  "kind": "judgments",
+  "history": "decided",
+  "corpus": "sv/national/caselaw",
+  "coverage": "85 decisions of the Corte Suprema de Justicia and other courts from web-archive copies of the Centro de Documentación Judicial PDFs, one file each, dated the day decided",
+  "record_note": "Court decisions, not laws. Published by Lexifina for free public access, with the source named. The terms the texts are reused under are in LICENSE."
+}
