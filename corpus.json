@@ -1,10 +1,13 @@
 {
-  "path": "el-salvador/national/caselaw",
-  "name": "El Salvador: case law",
-  "language": "es",
-  "kind": "judgments",
-  "history": "decided",
-  "corpus": "sv/national/caselaw",
-  "coverage": "86 decisions of the Corte Suprema de Justicia and other courts from web-archive copies of the Centro de Documentación Judicial PDFs, one file each, dated the day decided",
-  "record_note": "Court decisions, not laws. Published by Lexifina for free public access, with the source named. The terms the texts are reused under are in LICENSE."
+ "path": "el-salvador/national/caselaw",
+ "name": "El Salvador: case law",
+ "language": "es",
+ "kind": "judgments",
+ "history": "in-force",
+ "corpus": "sv/national/caselaw",
+ "coverage": "86 decisions of the Corte Suprema de Justicia and other courts from web-archive copies of the Centro de Documentación Judicial PDFs, one file each, dated the day decided",
+ "record_note": "Court decisions, not laws. Published by Lexifina for free public access, with the source named. The terms the texts are reused under are in LICENSE.",
+ "in_force_trailer": "Decided",
+ "history_from": "1960-06-03",
+ "record_to": "2022-09-19"
 }
